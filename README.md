@@ -1,5 +1,7 @@
 # openclaw-token-audit
 
+[Русская версия](README.ru.md)
+
 **Why is my OpenClaw agent spending tokens or hitting rate limits when nobody talks to it?**
 
 A read-only script that shows idle model runs per day and where they come from:
